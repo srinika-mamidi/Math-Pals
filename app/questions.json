@@ -1,0 +1,1856 @@
+{
+ "lessons": [
+  {
+   "start": "f23986b6396f#1",
+   "t": "True or false?",
+   "sub": "Same answer or not?"
+  },
+  {
+   "start": "07c1146476c2#1",
+   "t": "Tens and ones",
+   "sub": "Add tens, then ones"
+  },
+  {
+   "start": "ded76f8884e7#1",
+   "t": "Word problems",
+   "sub": "Find the important numbers"
+  },
+  {
+   "start": "38e89e2e23a8#1",
+   "t": "Break apart numbers",
+   "sub": "Split into 10 and more"
+  },
+  {
+   "start": "b913b85452f0#1",
+   "t": "Fractions: halves",
+   "sub": "Equal parts"
+  },
+  {
+   "start": "c0660adaac31#1",
+   "t": "Halves and fourths",
+   "sub": "Sleepover sharing"
+  },
+  {
+   "start": "2fc4f635d69c#1",
+   "t": "Coins",
+   "sub": "Penny, nickel, dime, quarter"
+  },
+  {
+   "start": "9f5f5bf41411#1",
+   "t": "Place value",
+   "sub": "Hundreds, tens and ones"
+  },
+  {
+   "start": "50946bba119d#1",
+   "t": "More place value",
+   "sub": "Place value game"
+  },
+  {
+   "start": "7e1b899e97dd#1",
+   "t": "Telling time",
+   "sub": "Pink slides"
+  },
+  {
+   "start": "de2f80d9c605#1",
+   "t": "Comparing numbers",
+   "sub": "Blue slides: < > ="
+  },
+  {
+   "start": "41a0eda5c563#1",
+   "t": "Comparing to 1,000",
+   "sub": "Purple slides"
+  },
+  {
+   "start": "e18fbfd5e036#1",
+   "t": "Number bonds",
+   "sub": "Green slides"
+  },
+  {
+   "start": "4dff6f878603#1",
+   "t": "2-step word problems",
+   "sub": "Rainbow slides"
+  },
+  {
+   "start": "d961106f32c2#1",
+   "t": "Place value to 1,000s",
+   "sub": "Thousands, hundreds, tens, ones"
+  },
+  {
+   "start": "c4cbe23463f6#1",
+   "t": "Value of a digit",
+   "sub": "What does the digit mean?"
+  },
+  {
+   "start": "4f528ab61e57#1",
+   "t": "Adding coins",
+   "sub": "Count the money"
+  },
+  {
+   "start": "8f057b96b7dc#1",
+   "t": "Bills and money",
+   "sub": "Beach slides"
+  }
+ ],
+ "skip": [
+  "78afbfe3ba24#1",
+  "03cac0a6a6fd#2",
+  "ebecd38490e6#1",
+  "d2a436adf790#1",
+  "ecba55400b9a#1",
+  "0975830dfc85#1",
+  "761d75dce8e2#1",
+  "a5dc68de386f#1",
+  "c134d81901d6#1",
+  "6e71a9053dcd#1",
+  "6971bc198fe5#1",
+  "e763bf3c075a#1"
+ ],
+ "slides": {
+  "8f9370113ac9#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "James: 42 − 15. Jenny: 15 + 12. Do they get the same answer?",
+     "opts": [
+      "TRUE",
+      "FALSE"
+     ],
+     "ans": 0,
+     "exp": "42 − 15 = 27 and 15 + 12 = 27. TRUE!"
+    }
+   ]
+  },
+  "a27c04e99d23#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "TRUE or FALSE: 32 − 4 and 20 + 8 have the same answer.",
+     "opts": [
+      "TRUE",
+      "FALSE"
+     ],
+     "ans": 0,
+     "exp": "32 − 4 = 28 and 20 + 8 = 28. TRUE!"
+    }
+   ]
+  },
+  "e28b12d249e3#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Jackson got 12 + 12. Katy got 14 + 12. Same sum?",
+     "opts": [
+      "TRUE",
+      "FALSE"
+     ],
+     "ans": 1,
+     "exp": "12 + 12 = 24 and 14 + 12 = 26. FALSE!"
+    }
+   ]
+  },
+  "0d2a8cc83b51#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Snithika gets 14 + 15. Viviktha gets 17 + 12. Same answer?",
+     "opts": [
+      "TRUE",
+      "FALSE"
+     ],
+     "ans": 0,
+     "exp": "14 + 15 = 29 and 17 + 12 = 29. TRUE!"
+    }
+   ]
+  },
+  "809fb909923b#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Snithika has 12 index cards. She got 13 more. Use tens and ones!",
+     "rows": [
+      [
+       "Tens",
+       {
+        "ans": 2
+       },
+       "Ones",
+       {
+        "ans": 5
+       }
+      ],
+      [
+       "Total",
+       {
+        "ans": 25
+       }
+      ]
+     ],
+     "exp": "Tens: 1 + 1 = 2. Ones: 2 + 3 = 5. She has 25 cards."
+    }
+   ]
+  },
+  "962c6f8f783b#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Srinika has 13 roses. Snithika gave her 15. How many now?",
+     "rows": [
+      [
+       "Tens",
+       {
+        "ans": 2
+       },
+       "Ones",
+       {
+        "ans": 8
+       }
+      ],
+      [
+       "Total",
+       {
+        "ans": 28
+       }
+      ]
+     ],
+     "exp": "Tens: 1 + 1 = 2. Ones: 3 + 5 = 8. 28 roses!"
+    }
+   ]
+  },
+  "5112f46ad2fc#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "34 tablespoons of oil and 14 tablespoons of water. How many in all?",
+     "rows": [
+      [
+       "34 + 14 =",
+       {
+        "ans": 48
+       }
+      ]
+     ],
+     "exp": "34 + 14 = 48 tablespoons."
+    }
+   ]
+  },
+  "52d07177fb16#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Who used more tablespoons?",
+     "opts": [
+      "Snithika (34)",
+      "Mommy (14)"
+     ],
+     "ans": 0,
+     "exp": "34 is more than 14, so Snithika used more."
+    }
+   ]
+  },
+  "862790dd66a8#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "One test had 19 questions. Another had 14. How many altogether?",
+     "rows": [
+      [
+       "19 + 14 =",
+       {
+        "ans": 33
+       }
+      ]
+     ],
+     "exp": "19 + 14 = 33 questions."
+    }
+   ]
+  },
+  "cfa021458ff5#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "There were 42 flowers. There were 32 more. How many now?",
+     "rows": [
+      [
+       "42 + 32 =",
+       {
+        "ans": 74
+       }
+      ]
+     ],
+     "exp": "42 + 32 = 74 flowers."
+    }
+   ]
+  },
+  "ffd0e5732aa6#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Belle bought a toy for $6 and a pan for $13. Break apart 13!",
+     "rows": [
+      [
+       "13 = 10 and",
+       {
+        "ans": 3
+       }
+      ],
+      [
+       "10 + 6 =",
+       {
+        "ans": 16
+       }
+      ],
+      [
+       "16 + 3 =",
+       {
+        "ans": 19
+       }
+      ]
+     ],
+     "exp": "13 is 10 and 3. 10 + 6 = 16. 16 + 3 = 19. Belle spent $19."
+    }
+   ]
+  },
+  "dd9c2058947d#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Use the strategy: 19 + 12. Break apart 19!",
+     "rows": [
+      [
+       "19 = 10 and",
+       {
+        "ans": 9
+       }
+      ],
+      [
+       "10 + 12 =",
+       {
+        "ans": 22
+       }
+      ],
+      [
+       "22 + 9 =",
+       {
+        "ans": 31
+       }
+      ]
+     ],
+     "exp": "19 is 10 and 9. 10 + 12 = 22. 22 + 9 = 31."
+    }
+   ]
+  },
+  "59dd253e275a#1": {
+   "q": [
+    {
+     "t": "shade",
+     "q": "Make your own model of ¾. Tap to shade 3 of the 4 parts.",
+     "parts": 4,
+     "k": 3,
+     "exp": "¾ means 3 of 4 equal parts are shaded."
+    }
+   ]
+  },
+  "5f0829eb3828#1": {
+   "q": [
+    {
+     "t": "shade",
+     "q": "Draw a model of 4/4. Shade all 4 parts!",
+     "parts": 4,
+     "k": 4,
+     "exp": "4/4 is the whole thing."
+    },
+    {
+     "t": "shade",
+     "q": "Now draw a model of 1/4.",
+     "parts": 4,
+     "k": 1,
+     "exp": "1/4 is 1 of 4 equal parts."
+    }
+   ]
+  },
+  "a0aacc1fe942#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Would you like ¼ of a pizza or ½ of a pizza? Which piece is bigger?",
+     "opts": [
+      "¼",
+      "½"
+     ],
+     "ans": 1,
+     "exp": "½ is bigger! There are fewer pieces, so each piece is bigger.",
+     "big": 1
+    }
+   ]
+  },
+  "78e277330339#1": {
+   "q": [
+    {
+     "t": "shade",
+     "q": "Make a rectangle and shade ¼ of it.",
+     "parts": 4,
+     "k": 1,
+     "exp": "1 of 4 equal parts is ¼."
+    },
+    {
+     "t": "shade",
+     "q": "Make a rectangle and shade 2/2 of it.",
+     "parts": 2,
+     "k": 2,
+     "exp": "2/2 means both halves: the whole rectangle!"
+    }
+   ]
+  },
+  "b33c19bc7cdb#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Are halves bigger or fourths bigger?",
+     "opts": [
+      "Halves",
+      "Fourths"
+     ],
+     "ans": 0,
+     "exp": "Halves are bigger. The pieces of halves are bigger than the pieces of fourths."
+    }
+   ]
+  },
+  "42e795289d9c#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which shape is in fourths?",
+     "opts": [
+      "Triangle",
+      "Square"
+     ],
+     "ans": 1,
+     "exp": "The square. The triangle’s parts are not equal."
+    }
+   ]
+  },
+  "22aa0c860d1e#1": {
+   "q": [
+    {
+     "t": "shade",
+     "q": "Now you make a model of ¾.",
+     "parts": 4,
+     "k": 3,
+     "exp": "3 of 4 equal parts shaded is ¾."
+    }
+   ]
+  },
+  "019015d2232c#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "4 people share one rectangle cake. How many equal pieces?",
+     "rows": [
+      [
+       "Pieces:",
+       {
+        "ans": 4
+       }
+      ]
+     ],
+     "exp": "4 people means 4 equal pieces, or fourths."
+    }
+   ]
+  },
+  "2ef174a41b3b#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "2 people share a rectangle pizza. How many equal pieces?",
+     "rows": [
+      [
+       "Pieces:",
+       {
+        "ans": 2
+       }
+      ]
+     ],
+     "exp": "2 people means 2 equal pieces, or halves."
+    }
+   ]
+  },
+  "153639cbf5b7#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "How many cents is a dime?",
+     "opts": [
+      "1",
+      "5",
+      "10",
+      "25"
+     ],
+     "ans": 2,
+     "exp": "A dime is 10 cents.",
+     "big": 1
+    }
+   ]
+  },
+  "5712e467cdad#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Sally has 2 quarters. Each bouncy ball is 25 cents. How many balls can she buy?",
+     "rows": [
+      [
+       "Balls:",
+       {
+        "ans": 2
+       }
+      ]
+     ],
+     "exp": "25 + 25 = 50 cents. That buys 2 balls."
+    }
+   ]
+  },
+  "4148c5072933#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What is a dime and a quarter equal?",
+     "rows": [
+      [
+       "10 + 25 =",
+       {
+        "ans": 35
+       },
+       "cents"
+      ]
+     ],
+     "exp": "A dime is 10 cents and a quarter is 25 cents: 35 cents."
+    },
+    {
+     "t": "fill",
+     "q": "How many cents is a penny?",
+     "rows": [
+      [
+       {
+        "ans": 1
+       },
+       "cent"
+      ]
+     ],
+     "exp": "A penny is 1 cent."
+    }
+   ]
+  },
+  "9430dea14029#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which is bigger: hundreds, tens or ones place value?",
+     "opts": [
+      "Hundreds",
+      "Tens",
+      "Ones"
+     ],
+     "ans": 0,
+     "exp": "Hundreds! 1 hundred = 10 tens = 100 ones."
+    }
+   ]
+  },
+  "9b5da7db3522#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What number is in the chart?",
+     "rows": [
+      [
+       "Number:",
+       {
+        "ans": 651
+       }
+      ]
+     ],
+     "exp": "6 hundreds, 5 tens, 1 one is 651."
+    }
+   ]
+  },
+  "654b68276dab#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Snithika has 125 days left. Which number is in the hundreds place?",
+     "rows": [
+      [
+       "Hundreds:",
+       {
+        "ans": 1
+       }
+      ]
+     ],
+     "exp": "In 125 the 1 is in the hundreds place."
+    }
+   ]
+  },
+  "1fc4e0a337df#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "How many digits are in 125?",
+     "rows": [
+      [
+       "Digits:",
+       {
+        "ans": 3
+       }
+      ]
+     ],
+     "exp": "1, 2 and 5: 3 digits."
+    }
+   ]
+  },
+  "3e1fd2f6d579#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Make a place value chart with 223.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 2
+       },
+       "T",
+       {
+        "ans": 2
+       },
+       "O",
+       {
+        "ans": 3
+       }
+      ]
+     ],
+     "exp": "223 = 2 hundreds, 2 tens, 3 ones."
+    },
+    {
+     "t": "fill",
+     "q": "What does the 3 represent in 123?",
+     "rows": [
+      [
+       "The 3 is",
+       {
+        "ans": 3
+       }
+      ]
+     ],
+     "exp": "The 3 is in the ones place, so it is 3."
+    }
+   ]
+  },
+  "12c338e6e09d#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "How many tens equal a hundred?",
+     "rows": [
+      [
+       "Tens:",
+       {
+        "ans": 10
+       }
+      ]
+     ],
+     "exp": "10 tens = 1 hundred."
+    },
+    {
+     "t": "fill",
+     "q": "How many ones equal a ten?",
+     "rows": [
+      [
+       "Ones:",
+       {
+        "ans": 10
+       }
+      ]
+     ],
+     "exp": "10 ones = 1 ten."
+    }
+   ]
+  },
+  "a52158fca2ff#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "How many tens are in 64?",
+     "opts": [
+      "7",
+      "4",
+      "6",
+      "3"
+     ],
+     "ans": 2,
+     "exp": "64 = 6 tens and 4 ones.",
+     "big": 1
+    }
+   ],
+   "hide": [
+    753
+   ]
+  },
+  "32bff2ca12de#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "How many hundreds, tens and ones are in 534?",
+     "opts": [
+      "5 hundreds, 4 tens, 3 ones",
+      "4 hundreds, 3 tens, 5 ones",
+      "6 hundreds, 6 tens, 5 ones",
+      "5 hundreds, 3 tens, 4 ones"
+     ],
+     "ans": 3,
+     "exp": "534 = 5 hundreds, 3 tens, 4 ones."
+    }
+   ],
+   "hide": [
+    761
+   ]
+  },
+  "f9850b8cd539#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "How many hundreds are in 332?",
+     "opts": [
+      "2 hundreds",
+      "3 hundreds",
+      "332 hundreds",
+      "1 hundred"
+     ],
+     "ans": 1,
+     "exp": "332 has 3 hundreds."
+    }
+   ],
+   "hide": [
+    769
+   ]
+  },
+  "821dbf61649c#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Is one hundred, one ten, or one one bigger?",
+     "opts": [
+      "One hundred",
+      "One ten",
+      "One one"
+     ],
+     "ans": 0,
+     "exp": "One hundred is the biggest."
+    }
+   ],
+   "hide": [
+    777
+   ]
+  },
+  "bf2a98e95f2d#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "How many digits are in 1234?",
+     "opts": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "ans": 2,
+     "exp": "1, 2, 3, 4: 4 digits.",
+     "big": 1
+    }
+   ],
+   "hide": [
+    785
+   ]
+  },
+  "11ab8fcf875a#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "What number is in the tens place in 437?",
+     "opts": [
+      "7",
+      "5",
+      "3",
+      "4"
+     ],
+     "ans": 2,
+     "exp": "437: the 3 is in the tens place.",
+     "big": 1
+    }
+   ],
+   "hide": [
+    793
+   ]
+  },
+  "0fcad88f009b#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "What place values did I teach you?",
+     "opts": [
+      "Hundreds",
+      "Tens",
+      "Ones",
+      "All of the above"
+     ],
+     "ans": 3,
+     "exp": "All of the above: hundreds, tens and ones!"
+    }
+   ],
+   "hide": [
+    800
+   ]
+  },
+  "2cac6699c4d1#1": {
+   "q": [
+    {
+     "t": "wyr",
+     "q": "Would you rather be an animal or an insect?",
+     "opts": [
+      "An animal",
+      "An insect"
+     ]
+    }
+   ]
+  },
+  "c778499fbbbd#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What time does the clock show?",
+     "rows": [
+      [
+       {
+        "ans": 6
+       },
+       ":",
+       {
+        "ans": 15
+       }
+      ]
+     ],
+     "exp": "The hour hand is at 6, and counting by 5s the minute hand shows 15. So it is 6:15.",
+     "hint": "Look at the short hand for the hour, then count by 5s for the minutes."
+    }
+   ],
+   "hide": [
+    869
+   ]
+  },
+  "dcbcb4989103#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What time does the clock show?",
+     "rows": [
+      [
+       {
+        "ans": 9
+       },
+       ":",
+       {
+        "ans": 30
+       }
+      ]
+     ],
+     "exp": "The hour hand is at 9, and counting by 5s the minute hand shows 30. So it is 9:30.",
+     "hint": "Look at the short hand for the hour, then count by 5s for the minutes."
+    }
+   ],
+   "hide": [
+    877
+   ]
+  },
+  "4ac3278dac52#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What time does the clock show?",
+     "rows": [
+      [
+       {
+        "ans": 5
+       },
+       ":",
+       {
+        "ans": 0
+       }
+      ]
+     ],
+     "exp": "The hour hand is at 5, and counting by 5s the minute hand shows 00. So it is 5:00.",
+     "hint": "Look at the short hand for the hour, then count by 5s for the minutes."
+    }
+   ],
+   "hide": [
+    884
+   ]
+  },
+  "4467364d104e#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What time does the clock show?",
+     "rows": [
+      [
+       {
+        "ans": 7
+       },
+       ":",
+       {
+        "ans": 15
+       }
+      ]
+     ],
+     "exp": "The hour hand is at 7, and counting by 5s the minute hand shows 15. So it is 7:15.",
+     "hint": "Look at the short hand for the hour, then count by 5s for the minutes."
+    }
+   ],
+   "hide": [
+    891
+   ]
+  },
+  "64466acfa74e#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which clock shows 8:30?",
+     "opts": [
+      "<svg viewBox=\"0 0 100 100\" width=\"110\" role=\"img\" aria-label=\"clock\"><circle cx=\"50\" cy=\"50\" r=\"47\" fill=\"#fff\" stroke=\"#22182a\" stroke-width=\"4\"/><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">11</text><text x=\"49.99999999999999\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">12</text><line x1=\"50\" y1=\"50\" x2=\"42.47555684683529\" y2=\"70.67323765728999\" stroke=\"#22182a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"21.42116167511353\" y2=\"66.50000000000001\" stroke=\"#ff4d6d\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"#22182a\"/></svg>A",
+      "<svg viewBox=\"0 0 100 100\" width=\"110\" role=\"img\" aria-label=\"clock\"><circle cx=\"50\" cy=\"50\" r=\"47\" fill=\"#fff\" stroke=\"#22182a\" stroke-width=\"4\"/><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">11</text><text x=\"49.99999999999999\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">12</text><line x1=\"50\" y1=\"50\" x2=\"28.7496318216405\" y2=\"55.69401899225545\" stroke=\"#22182a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"50.00000000000001\" y2=\"83\" stroke=\"#ff4d6d\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"#22182a\"/></svg>B",
+      "<svg viewBox=\"0 0 100 100\" width=\"110\" role=\"img\" aria-label=\"clock\"><circle cx=\"50\" cy=\"50\" r=\"47\" fill=\"#fff\" stroke=\"#22182a\" stroke-width=\"4\"/><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">11</text><text x=\"49.99999999999999\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">12</text><line x1=\"50\" y1=\"50\" x2=\"30.947441116742354\" y2=\"61.000000000000014\" stroke=\"#22182a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"17\" stroke=\"#ff4d6d\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"#22182a\"/></svg>C",
+      "<svg viewBox=\"0 0 100 100\" width=\"110\" role=\"img\" aria-label=\"clock\"><circle cx=\"50\" cy=\"50\" r=\"47\" fill=\"#fff\" stroke=\"#22182a\" stroke-width=\"4\"/><text x=\"69\" y=\"21.091034656191326\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">1</text><text x=\"82.90896534380866\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">2</text><text x=\"88\" y=\"54\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">3</text><text x=\"82.90896534380867\" y=\"73\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">4</text><text x=\"69\" y=\"86.90896534380867\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">5</text><text x=\"50.00000000000001\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">6</text><text x=\"30.999999999999996\" y=\"86.90896534380866\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">7</text><text x=\"17.09103465619134\" y=\"73.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">8</text><text x=\"12\" y=\"54.00000000000001\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">9</text><text x=\"17.091034656191333\" y=\"35\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">10</text><text x=\"30.999999999999982\" y=\"21.09103465619134\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">11</text><text x=\"49.99999999999999\" y=\"16\" font-size=\"10\" text-anchor=\"middle\" fill=\"#22182a\" font-family=\"Nunito\" font-weight=\"800\">12</text><line x1=\"50\" y1=\"50\" x2=\"70.67323765728999\" y2=\"57.52444315316471\" stroke=\"#22182a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"50\" x2=\"21.42116167511353\" y2=\"66.50000000000001\" stroke=\"#ff4d6d\" stroke-width=\"3\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"50\" r=\"3\" fill=\"#22182a\"/></svg>D"
+     ],
+     "ans": 1,
+     "exp": "At 8:30 the minute hand points at 6, and the hour hand is between 8 and 9."
+    }
+   ]
+  },
+  "c5efcb961c17#1": {
+   "q": [
+    {
+     "t": "wyr",
+     "q": "Would you rather be big or small?",
+     "opts": [
+      "Big",
+      "Small"
+     ]
+    }
+   ]
+  },
+  "7ef66b5ba243#1": {
+   "q": [
+    {
+     "t": "link",
+     "href": "https://www.youtube.com/watch?v=3qisu9NF1_0",
+     "label": "Watch the video"
+    }
+   ]
+  },
+  "b7830a8f6f8e#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 7 __ 19",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 0,
+     "exp": "7 < 19",
+     "big": 1
+    }
+   ]
+  },
+  "5722bba2168e#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 88 __ 67",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 2,
+     "exp": "88 > 67",
+     "big": 1
+    }
+   ]
+  },
+  "06dc17634871#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 6 __ 9",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 0,
+     "exp": "6 < 9",
+     "big": 1
+    },
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 77 __ 80",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 0,
+     "exp": "77 < 80",
+     "big": 1
+    },
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 90 __ 90",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 1,
+     "exp": "90 = 90",
+     "big": 1
+    },
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 7 __ 0",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 2,
+     "exp": "7 > 0",
+     "big": 1
+    }
+   ]
+  },
+  "5b1a2d104655#1": {
+   "q": [
+    {
+     "t": "wyr",
+     "q": "Dessert or a drink for the rest of your life?",
+     "opts": [
+      "Dessert",
+      "A drink"
+     ]
+    }
+   ]
+  },
+  "af9b7007d754#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 876 __ 675",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 2,
+     "exp": "876 > 675",
+     "big": 1
+    }
+   ]
+  },
+  "ef7de50a9f77#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 764 __ 789",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 0,
+     "exp": "764 < 789",
+     "big": 1
+    }
+   ]
+  },
+  "a497fd11a8f6#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 567 __ 785",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 0,
+     "exp": "567 < 785",
+     "big": 1
+    },
+    {
+     "t": "choice",
+     "q": "Which sign goes in the blank? 657 __ 654",
+     "opts": [
+      "<",
+      "=",
+      ">"
+     ],
+     "ans": 2,
+     "exp": "657 > 654",
+     "big": 1
+    }
+   ]
+  },
+  "28f00f1dad45#1": {
+   "q": [
+    {
+     "t": "wyr",
+     "q": "Would you rather sneeze glitter or burp bubbles?",
+     "opts": [
+      "Sneeze glitter",
+      "Burp bubbles"
+     ]
+    }
+   ]
+  },
+  "15133b7b8b36#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Robo has 8 cookies. He gets 7 more. Fill in the number bond!",
+     "rows": [
+      [
+       "8 + 7 =",
+       {
+        "ans": 15
+       }
+      ]
+     ],
+     "exp": "8 and 7 make 15."
+    }
+   ],
+   "hide": [
+    1152
+   ]
+  },
+  "295e6ba0c2af#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "A lego set has 46 pieces. Another has 54. How many in all?",
+     "rows": [
+      [
+       "46 + 54 =",
+       {
+        "ans": 100
+       }
+      ]
+     ],
+     "exp": "46 + 54 = 100 pieces."
+    }
+   ]
+  },
+  "d27cb5514f49#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Sally finds 67 seashells, then 32 more. How many now?",
+     "rows": [
+      [
+       "67 + 32 =",
+       {
+        "ans": 99
+       }
+      ]
+     ],
+     "exp": "67 + 32 = 99 seashells."
+    },
+    {
+     "t": "fill",
+     "q": "Bob has 45 cookies. He gets 43 more. How many now?",
+     "rows": [
+      [
+       "45 + 43 =",
+       {
+        "ans": 88
+       }
+      ]
+     ],
+     "exp": "45 + 43 = 88 cookies."
+    }
+   ]
+  },
+  "59d6c5d3dd09#1": {
+   "q": [
+    {
+     "t": "wyr",
+     "q": "Fly like a bird or swim like a dolphin?",
+     "opts": [
+      "Fly",
+      "Swim"
+     ]
+    }
+   ]
+  },
+  "d53a1929d483#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Jonah has $32. He earns $10 more, then buys a $14 action figure. How much is left?",
+     "rows": [
+      [
+       "32 + 10 =",
+       {
+        "ans": 42
+       }
+      ],
+      [
+       "42 − 14 =",
+       {
+        "ans": 28
+       }
+      ]
+     ],
+     "exp": "Step 1: 32 + 10 = 42. Step 2: 42 − 14 = 28.",
+     "hint": "Do step 1 first, then use that answer in step 2."
+    }
+   ]
+  },
+  "fdaa9fae5df2#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Video games: 17 in stock. They get 12 more. Customers buy 15. How many now?",
+     "rows": [
+      [
+       "17 + 12 =",
+       {
+        "ans": 29
+       }
+      ],
+      [
+       "29 − 15 =",
+       {
+        "ans": 14
+       }
+      ]
+     ],
+     "exp": "Step 1: 17 + 12 = 29. Step 2: 29 − 15 = 14.",
+     "hint": "Do step 1 first, then use that answer in step 2."
+    }
+   ]
+  },
+  "67e10e9210b6#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Ponies: 15 at the stable. They get 11 more. People buy 11. How many left?",
+     "rows": [
+      [
+       "15 + 11 =",
+       {
+        "ans": 26
+       }
+      ],
+      [
+       "26 − 11 =",
+       {
+        "ans": 15
+       }
+      ]
+     ],
+     "exp": "Step 1: 15 + 11 = 26. Step 2: 26 − 11 = 15.",
+     "hint": "Do step 1 first, then use that answer in step 2."
+    }
+   ]
+  },
+  "f85edd9e9abb#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Restaurant: 43 burgers. Customers buy 12. Workers get 11 more. How many now?",
+     "rows": [
+      [
+       "43 − 12 =",
+       {
+        "ans": 31
+       }
+      ],
+      [
+       "31 + 11 =",
+       {
+        "ans": 42
+       }
+      ]
+     ],
+     "exp": "Step 1: 43 − 12 = 31. Step 2: 31 + 11 = 42.",
+     "hint": "Do step 1 first, then use that answer in step 2."
+    }
+   ]
+  },
+  "615616238ad0#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Elephants: 12 at the circus. He sells 7. He buys 8 more. How many now?",
+     "rows": [
+      [
+       "12 − 7 =",
+       {
+        "ans": 5
+       }
+      ],
+      [
+       "5 + 8 =",
+       {
+        "ans": 13
+       }
+      ]
+     ],
+     "exp": "Step 1: 12 − 7 = 5. Step 2: 5 + 8 = 13.",
+     "hint": "Do step 1 first, then use that answer in step 2."
+    }
+   ]
+  },
+  "507be4a19b24#1": {
+   "q": [
+    {
+     "t": "wyr",
+     "q": "Explore the deep ocean or visit outer space?",
+     "opts": [
+      "The ocean",
+      "Outer space"
+     ]
+    }
+   ]
+  },
+  "51a7335a7ada#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What number is in the thousands place in 6,453?",
+     "rows": [
+      [
+       "Thousands:",
+       {
+        "ans": 6
+       }
+      ]
+     ],
+     "exp": "6,453: the 6 is in the thousands place."
+    }
+   ]
+  },
+  "dda1d8e84fb7#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "What place value is the 3 in 1,234?",
+     "opts": [
+      "Thousands",
+      "Hundreds",
+      "Tens",
+      "Ones"
+     ],
+     "ans": 2,
+     "exp": "1,234: the 3 is in the tens place."
+    }
+   ]
+  },
+  "5a22be5e349a#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "In 6,873, what number is in the hundreds place?",
+     "rows": [
+      [
+       "Hundreds:",
+       {
+        "ans": 8
+       }
+      ]
+     ],
+     "exp": "6,873: the 8 is in the hundreds place."
+    },
+    {
+     "t": "fill",
+     "q": "In 6,873, what number is in the tens place?",
+     "rows": [
+      [
+       "Tens:",
+       {
+        "ans": 7
+       }
+      ]
+     ],
+     "exp": "6,873: the 7 is in the tens place."
+    },
+    {
+     "t": "choice",
+     "q": "Which place is the 6 in, in 6,873?",
+     "opts": [
+      "Thousands",
+      "Hundreds",
+      "Tens",
+      "Ones"
+     ],
+     "ans": 0,
+     "exp": "The 6 is in the thousands place."
+    }
+   ]
+  },
+  "ef4258c456af#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Build the number 962. Put each digit in the right place.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 9
+       },
+       "T",
+       {
+        "ans": 6
+       },
+       "O",
+       {
+        "ans": 2
+       }
+      ]
+     ],
+     "exp": "962 = 9 hundreds, 6 tens, 2 ones."
+    }
+   ]
+  },
+  "a9f14f1bd471#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Build the number 681. Put each digit in the right place.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 6
+       },
+       "T",
+       {
+        "ans": 8
+       },
+       "O",
+       {
+        "ans": 1
+       }
+      ]
+     ],
+     "exp": "681 = 6 hundreds, 8 tens, 1 ones."
+    }
+   ]
+  },
+  "c70b4080565c#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Build the number 731. Put each digit in the right place.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 7
+       },
+       "T",
+       {
+        "ans": 3
+       },
+       "O",
+       {
+        "ans": 1
+       }
+      ]
+     ],
+     "exp": "731 = 7 hundreds, 3 tens, 1 ones."
+    }
+   ]
+  },
+  "abb025e9e502#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What number is in the hundreds place in 4,826?",
+     "rows": [
+      [
+       "Hundreds:",
+       {
+        "ans": 8
+       }
+      ]
+     ],
+     "exp": "4,826: the 8 is in the hundreds place."
+    },
+    {
+     "t": "choice",
+     "q": "The number 6 is in what place in 6,927?",
+     "opts": [
+      "Thousands",
+      "Hundreds",
+      "Tens",
+      "Ones"
+     ],
+     "ans": 0,
+     "exp": "6,927: the 6 is in the thousands place."
+    }
+   ]
+  },
+  "c8eb8c8738ce#1": {
+   "q": [
+    {
+     "t": "wyr",
+     "q": "Travel 100 years into the past or the future?",
+     "opts": [
+      "The past",
+      "The future"
+     ]
+    }
+   ]
+  },
+  "fe52578faf00#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "What does the 7 represent in 7,826?",
+     "opts": [
+      "Thousands",
+      "700",
+      "70",
+      "7,000"
+     ],
+     "ans": 3,
+     "exp": "The 7 is in the thousands place, so it is worth 7,000."
+    }
+   ]
+  },
+  "0eadda70d54b#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What does the 7 represent in 6,827?",
+     "rows": [
+      [
+       "The 7 =",
+       {
+        "ans": 7
+       }
+      ]
+     ],
+     "exp": "The 7 is in the ones place, so it is 7."
+    },
+    {
+     "t": "choice",
+     "q": "What place value is the 5 in 8,657?",
+     "opts": [
+      "Thousands",
+      "Hundreds",
+      "Tens",
+      "Ones"
+     ],
+     "ans": 2,
+     "exp": "8,657: the 5 is in the tens place."
+    },
+    {
+     "t": "fill",
+     "q": "What does the 1 represent in 1,927?",
+     "rows": [
+      [
+       "The 1 =",
+       {
+        "ans": 1000
+       }
+      ]
+     ],
+     "exp": "The 1 is in the thousands place, so it is 1,000."
+    }
+   ],
+   "hide": [
+    1474,
+    1478,
+    "r:Tens"
+   ]
+  },
+  "010ee20d02df#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Build the number 532. Put each digit in the right place.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 5
+       },
+       "T",
+       {
+        "ans": 3
+       },
+       "O",
+       {
+        "ans": 2
+       }
+      ]
+     ],
+     "exp": "532 = 5 hundreds, 3 tens, 2 ones."
+    }
+   ]
+  },
+  "a51f5c8c0adb#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Build the number 741. Put each digit in the right place.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 7
+       },
+       "T",
+       {
+        "ans": 4
+       },
+       "O",
+       {
+        "ans": 1
+       }
+      ]
+     ],
+     "exp": "741 = 7 hundreds, 4 tens, 1 ones."
+    }
+   ]
+  },
+  "8da262b9c9f5#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Build the number 872. Put each digit in the right place.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 8
+       },
+       "T",
+       {
+        "ans": 7
+       },
+       "O",
+       {
+        "ans": 2
+       }
+      ]
+     ],
+     "exp": "872 = 8 hundreds, 7 tens, 2 ones."
+    }
+   ]
+  },
+  "a1edd66e9f08#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Build the number 321. Put each digit in the right place.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 3
+       },
+       "T",
+       {
+        "ans": 2
+       },
+       "O",
+       {
+        "ans": 1
+       }
+      ]
+     ],
+     "exp": "321 = 3 hundreds, 2 tens, 1 ones."
+    }
+   ]
+  },
+  "82f4a3ae33f9#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Build the number 872. Put each digit in the right place.",
+     "rows": [
+      [
+       "H",
+       {
+        "ans": 8
+       },
+       "T",
+       {
+        "ans": 7
+       },
+       "O",
+       {
+        "ans": 2
+       }
+      ]
+     ],
+     "exp": "872 = 8 hundreds, 7 tens, 2 ones."
+    }
+   ]
+  },
+  "8003d8d278d5#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Sally has 872. Bob has 728. Which number has more tens?",
+     "opts": [
+      "872",
+      "728"
+     ],
+     "ans": 0,
+     "exp": "872 has 7 tens. 728 has 2 tens.",
+     "big": 1
+    }
+   ]
+  },
+  "9224102cfd93#1": {
+   "q": [
+    {
+     "t": "wyr",
+     "q": "Would you rather have a dog or a cat?",
+     "opts": [
+      "A dog",
+      "A cat"
+     ]
+    }
+   ]
+  },
+  "5ecd9e56168e#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What are these coins equal to? (quarter + dime + penny)",
+     "rows": [
+      [
+       "Cents:",
+       {
+        "ans": 36
+       }
+      ]
+     ],
+     "exp": "25 + 10 + 1 = 36 cents, or $0.36."
+    }
+   ],
+   "hide": [
+    1681
+   ]
+  },
+  "268407ce6329#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "What is the value of these coins?",
+     "opts": [
+      "30 cents",
+      "28 cents",
+      "4 cents",
+      "0 cents"
+     ],
+     "ans": 1,
+     "exp": "1 quarter + 3 pennies = 25 + 3 = 28 cents."
+    }
+   ],
+   "hide": [
+    1691
+   ]
+  },
+  "ec46e49a115e#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "What is the value of this picture? (2 quarters and 1 penny)",
+     "rows": [
+      [
+       "Cents:",
+       {
+        "ans": 51
+       }
+      ]
+     ],
+     "exp": "25 + 25 + 1 = 51 cents."
+    }
+   ]
+  },
+  "759e90c0699c#1": {
+   "q": [
+    {
+     "t": "fill",
+     "q": "Sam has $20. He buys pens for $7, a Kinder Joy for $2 and a book for $7.",
+     "rows": [
+      [
+       "7 + 2 + 7 =",
+       {
+        "ans": 16
+       }
+      ],
+      [
+       "20 − 16 =",
+       {
+        "ans": 4
+       }
+      ]
+     ],
+     "exp": "He spent $16, so he did not spend it all. $4 is left.",
+     "hint": "First add what he spent, then subtract from $20."
+    }
+   ]
+  },
+  "c03f38911a6d#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Veronica has $10 and spends $6. She pays $2 tax. How much is left?",
+     "opts": [
+      "$4",
+      "$8",
+      "$0",
+      "$2"
+     ],
+     "ans": 3,
+     "exp": "10 − 6 = 4. 4 − 2 = 2. She has $2 left.",
+     "big": 1
+    }
+   ],
+   "hide": [
+    1744
+   ]
+  },
+  "8668d309b437#1": {
+   "q": [
+    {
+     "t": "choice",
+     "q": "Gabby has $24. She buys Summer Fridays for $16 and Touchland for $8. Does she have enough?",
+     "opts": [
+      "Yes",
+      "No"
+     ],
+     "ans": 0,
+     "exp": "16 + 8 = 24. She has exactly enough!"
+    }
+   ]
+  }
+ }
+}

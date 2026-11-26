@@ -1,0 +1,71 @@
+name: Build and publish Math Pals
+
+# Runs every time something in slides/ (or the app code) changes on main,
+# and can also be started by hand from the Actions tab ("Run workflow").
+on:
+  push:
+    branches: [main]
+    paths: ['slides/**', 'app/**', 'tools/**', '.github/workflows/**']
+  workflow_dispatch:
+
+concurrency:
+  group: build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+      NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Find the PowerPoint
+        id: deck
+        run: |
+          shopt -s nullglob
+          files=(slides/*.pptx)
+          if [ ${#files[@]} -ne 1 ]; then
+            echo "::error::Put exactly ONE .pptx file in the slides folder (found ${#files[@]})."
+            exit 1
+          fi
+          echo "file=${files[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Install LibreOffice and tools
+        run: |
+          echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libreoffice-impress poppler-utils ttf-mscorefonts-installer fontconfig
+          pip install --quiet lxml pillow
+
+      - name: Install the fonts the slides use
+        run: |
+          git clone --quiet --depth 1 --filter=blob:none --sparse https://github.com/google/fonts.git /tmp/gf
+          cd /tmp/gf
+          git sparse-checkout set ofl/opensans ofl/archivoblack ofl/economica ofl/caveat ofl/dancingscript \
+            ofl/amaticsc ofl/permanentmarker ofl/oleoscript ofl/shadowsintolight ofl/lobster ofl/pacifico \
+            ofl/comfortaa ofl/merriweather ofl/robotocondensed ofl/monoton ofl/castorotitling ofl/righteous \
+            ofl/lexend ofl/ebgaramond ofl/rubikdistressed ofl/rubikbeastly ofl/petitformalscript ofl/knewave
+          mkdir -p ~/.fonts
+          find /tmp/gf/ofl -name '*.ttf' -exec cp {} ~/.fonts/ \;
+          fc-cache -f >/dev/null
+
+      - name: Build the app from the slides
+        run: python tools/build.py "${{ steps.deck.outputs.file }}" site
+
+      - name: Save a downloadable copy
+        uses: actions/upload-artifact@v4
+        with:
+          name: math-pals-site
+          path: site
+          retention-days: 30
+
+      - name: Publish to Netlify
+        if: env.NETLIFY_AUTH_TOKEN != '' && env.NETLIFY_SITE_ID != ''
+        run: npx --yes netlify-cli deploy --prod --dir site --site "$NETLIFY_SITE_ID" --auth "$NETLIFY_AUTH_TOKEN" --message "Slides update ${GITHUB_SHA::7}"
+
+      - name: Netlify not set up yet
+        if: env.NETLIFY_AUTH_TOKEN == '' || env.NETLIFY_SITE_ID == ''
+        run: echo "::warning::Built the app but did not publish it. Add NETLIFY_AUTH_TOKEN and NETLIFY_SITE_ID in Settings > Secrets and variables > Actions (see README)."

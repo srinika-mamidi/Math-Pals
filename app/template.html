@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Math Pals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cheerful and warm, the teacher's own slides brought to life
+   IDEA: the slide deck becomes a workbook: each slide sits on top, the kid answers right under it
+   PICTURE: the real slides (backgrounds, stickers, moving GIFs) at full card width
+   COLOUR and TYPE: the deck's bubblegum pink as the field, white cards, sunflower stars; Fredoka + Nunito
+   LAYOUT: one phone column; home = grid of lesson title slides; lesson = progress, slide, answer panel */
+:root{color-scheme:light dark;--bg:light-dark(#ff6fb5,#3a0f2a);--paper:light-dark(#fff,#24162a);--ink:light-dark(#22182a,#f6eef6);
+--soft:light-dark(#6d5a73,#c2adc6);--line:light-dark(#efe2ef,#45304c);--chip:light-dark(#fff0f8,#33213a);--sun:#ffcc33;--tom:#ff4d6d;--ok:#16a865;--blue:#3d7bff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+#app{min-height:100vh}
+.home{max-width:1100px;margin:0 auto;padding:14px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left))}
+.hero{color:#fff;padding:14px 4px 18px}
+.hero h1{font-size:44px}.hero p{margin:4px 0 0;font-weight:700}
+.subj{display:inline-block;background:var(--sun);color:#22182a;font-weight:800;border-radius:99px;padding:3px 14px;font-size:14px;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.lesson{text-align:left;background:var(--paper);border-radius:18px;overflow:hidden;box-shadow:0 5px 0 rgba(0,0,0,.2);display:flex;flex-direction:column}
+.lesson:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.2)}
+.lesson img{width:100%;aspect-ratio:var(--ar,1.776);object-fit:cover;display:block;background:var(--line)}
+.lesson span.t{padding:8px 10px 2px;font:600 17px/1.15 Fredoka,sans-serif}
+.lesson small{padding:0 10px;color:var(--soft);font-size:13px}
+.stars{color:var(--sun);letter-spacing:1px;white-space:nowrap;font-size:17px;padding:2px 10px 10px}
+.stars i{font-style:normal;color:var(--line)}
+.stage{display:flex;height:100vh;height:100dvh;gap:10px;padding:max(8px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
+.rail{flex:none;width:48px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.vbar{flex:1;width:12px;border-radius:99px;background:rgba(255,255,255,.3);overflow:hidden;display:flex;align-items:flex-end}
+.vbar b{display:block;width:100%;height:var(--p);background:var(--sun);border-radius:99px;transition:height .3s}
+.rail.r{width:76px;justify-content:center}
+.nextbig{width:68px;height:68px;border-radius:50%;background:var(--ok);color:#fff;font:700 32px Fredoka,sans-serif;box-shadow:0 5px 0 #0f7a49}
+.nextbig:active{transform:translateY(3px);box-shadow:0 2px 0 #0f7a49}
+.sbox{flex:1;min-height:0;container-type:size;display:grid;place-items:center}
+.qmode .sbox{flex:0 0 calc(70% - 34px)}
+.sbox .slide{width:min(100cqw,calc(100cqh * var(--ar,1.776)))}
+.panel{flex:1;overflow-y:auto;background:var(--paper);border-radius:18px;padding:14px;box-shadow:0 5px 0 rgba(0,0,0,.2)}
+.endwrap{max-width:560px;margin:0 auto;padding:16px}
+.endwrap .panel{overflow:visible}
+#rot{display:none;position:fixed;inset:0;z-index:20;background:var(--bg);color:#fff;place-items:center;text-align:center;padding:24px}
+#rot h2{font-size:32px;margin:14px 0 8px}#rot .ph{font-size:70px;display:inline-block;animation:tilt 2s infinite}
+@keyframes tilt{0%,30%{transform:rotate(0)}60%,100%{transform:rotate(90deg)}}
+#rot button{margin-top:22px;background:#fff;color:#22182a;border-radius:99px;padding:12px 22px;font-weight:800}
+@media (orientation:portrait) and (max-width:760px){#rot:not(.off){display:grid}
+ .stage{flex-direction:column;height:auto;min-height:100dvh}.rail,.rail.r{flex-direction:row;width:auto;justify-content:flex-start}
+ .vbar{height:12px;width:auto;align-items:stretch}.vbar b{height:100%;width:var(--p)}
+ .sbox,.qmode .sbox{flex:none;container-type:inline-size}.sbox .slide{width:100%}.rail.r{justify-content:flex-end}.panel{overflow:visible}}
+
+.x{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.25);color:#fff;font-size:22px;flex:none}
+.cnt{color:#fff;font-weight:800;font-size:14px;white-space:nowrap}
+.slide{position:relative;aspect-ratio:var(--ar,1.776);border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 6px 0 rgba(0,0,0,.2)}
+.slide img{position:absolute;display:block}
+.slide>img.bgi{inset:0;width:100%;height:100%}
+.zoom{position:absolute;right:8px;bottom:8px;width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.45);color:#fff;font-size:18px}
+.q{font:600 22px/1.25 Fredoka,sans-serif;margin:0 0 6px}
+.hint{color:var(--soft);margin:0}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;font:600 26px Fredoka,sans-serif;margin:10px 0}
+.blank{min-width:72px;height:56px;border-radius:14px;border:3px dashed var(--soft);display:inline-grid;place-items:center;font:inherit;padding:0 8px}
+.blank.on{border:3px solid var(--blue);background:var(--chip)}
+.blank.ok{border:3px solid var(--ok);color:var(--ok)}.blank.no{border:3px solid var(--tom);color:var(--tom)}
+.pad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px}
+.pad button{height:56px;border-radius:16px;background:var(--chip);font:600 26px Fredoka,sans-serif}
+.go{display:block;width:100%;margin-top:14px;height:58px;border-radius:18px;background:var(--tom);color:#fff;font:600 22px Fredoka,sans-serif;box-shadow:0 5px 0 #c22f4c;text-align:center;line-height:58px;text-decoration:none}
+.go:active{transform:translateY(3px);box-shadow:0 2px 0 #c22f4c}
+.go.green{background:var(--ok);box-shadow:0 5px 0 #0f7a49}
+.go.blue{background:var(--blue);box-shadow:0 5px 0 #2a57bb}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.opts.one{grid-template-columns:minmax(0,1fr)}
+.opt{border-radius:18px;border:3px solid var(--line);padding:10px;font:600 20px/1.2 Fredoka,sans-serif;display:grid;justify-items:center;gap:6px;min-height:58px;background:var(--paper)}
+.opt.big{font-size:34px}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--paper))}
+.opt.no{border-color:var(--tom);background:color-mix(in srgb,var(--tom) 13%,var(--paper))}
+.opt.pick{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 13%,var(--paper))}
+.fb{margin-top:12px;border-radius:16px;padding:12px 14px;font-weight:800}
+.fb span{font-weight:600}
+.fb.good{background:color-mix(in srgb,var(--ok) 15%,transparent)}
+.fb.bad{background:color-mix(in srgb,var(--tom) 13%,transparent)}
+.vis{display:flex;justify-content:center;margin:8px 0}.vis svg{max-width:100%;height:auto}
+.part{cursor:pointer}
+.shake{animation:sh .35s}@keyframes sh{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+@media (prefers-reduced-motion:reduce){.shake{animation:none}.vbar b{transition:none}#rot .ph{animation:none}}
+.end{text-align:center}.end .stars{font-size:54px;display:block;margin:10px 0;padding:0}
+.note{color:#fff;font-weight:700;font-size:14px;text-align:center;margin-top:18px}
+.full{position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:9;display:grid;place-items:center;padding:10px}
+.full .slide{width:min(100%,calc((100vh - 20px)*var(--ar,1.776)));box-shadow:none}
+@media(max-width:380px){.hero h1{font-size:36px}.q{font-size:20px}.row{font-size:22px}.blank{min-width:58px}.opt.big{font-size:28px}}
+@media (max-height:520px){.q{font-size:16px;line-height:1.2;margin-bottom:4px}.hint{font-size:14px}.row{font-size:20px;gap:6px;margin:6px 0}.blank{min-width:50px;height:42px}
+ .pad{gap:6px;margin-top:8px}.pad button{height:42px;font-size:21px}.go{height:46px;line-height:46px;font-size:18px;margin-top:8px}
+ .opts{gap:8px;margin-top:8px}.opt{min-height:44px;font-size:16px;padding:6px;border-radius:14px}.opt.big{font-size:24px}.opt svg{width:80px}
+ .fb{margin-top:8px;padding:8px 10px;font-size:14px}.panel{padding:10px}.hero{padding:6px 4px 10px}.hero h1{font-size:32px}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="rot"><div><span class="ph" aria-hidden="true">📱</span><h2>Turn your phone sideways</h2><p>Math Pals works best when your phone is turned on its side.</p><button id="rotok">Keep going anyway</button></div></div>
+<script>
+{
+const DATA=__DATA__;
+const GIFS=DATA.gifs,QS=DATA.qs,L=DATA.lessons;
+document.documentElement.style.setProperty('--ar',DATA.ratio);
+
+/* ---------- state ---------- */
+let save={};try{save=JSON.parse(localStorage.getItem('mathpals2')||'{}')}catch(e){}
+const store=()=>{try{localStorage.setItem('mathpals2',JSON.stringify(save))}catch(e){}};
+const app=document.getElementById('app');let S=null;
+const starStr=n=>'★'.repeat(n)+'<i>'+'★'.repeat(3-n)+'</i>';
+const norm=x=>typeof x==='number'?{n:x,t:'view'}:x;
+const isQ=it=>['fill','choice','shade'].includes(it.t);
+
+function slideHTML(n,hidden,zoom){
+  const g=(GIFS[n]||[]).map(([f,x,y,w,h])=>`<img src="g/${f}" alt="" style="left:${x}%;top:${y}%;width:${w}%;height:${h}%">`).join('');
+  return `<div class="slide"><img class="bgi" src="s/${hidden?'q':''}${n}.jpg" alt="Slide ${n}">${g}${zoom?'<button class="zoom" data-zoom aria-label="Make slide bigger">⤢</button>':''}</div>`}
+
+function home(){S=null;
+  app.innerHTML=`<div class="home"><header class="hero"><span class="subj">Math</span><h1>Math Pals</h1><p>${L.length} lessons from the math slides. Pick one and earn stars!</p></header><div class="grid">`+
+  L.map((l,i)=>`<button class="lesson" data-open="${i}"><img src="s/${norm(l.s[0]).n}.jpg" alt="" loading="lazy"><span class="t">${i+1}. ${l.t}</span><small>${l.sub}</small><span class="stars">${starStr(save[i]||0)}</span></button>`).join('')+
+  `</div><p class="note">More subjects coming soon.</p></div>`;scrollTo(0,0)}
+
+function open(i){const items=L[i].s.map(norm);const last={};items.forEach((it,k)=>{if(isQ(it))last[it.n]=k});
+  S={i,items,last,k:0,score:0,graded:0};step()}
+
+function step(){const it=S.items[S.k];S.tries=0;S.done=(it.t==='view'||it.t==='link');S.act=0;S.sel=[];S.pickd=null;
+  const hidden=QS.includes(it.n)&&S.last[it.n]>=S.k;let body='';
+  if(it.t==='view')body=`<button class="go green" data-next>Next</button>`;
+  else if(it.t==='link')body=`<a class="go blue" href="${it.href}" target="_blank" rel="noopener">${it.label}</a><button class="go green" data-next>Next</button>`;
+  else if(it.t==='wyr')body=`<p class="q">${it.q}</p><div class="opts">${it.opts.map((o,j)=>`<button class="opt" data-wyr="${j}">${o}</button>`).join('')}</div><div id="fb"></div>`;
+  else if(it.t==='choice'){const one=!it.big&&it.opts.some(o=>o.length>14&&!o.startsWith('<svg'));
+    body=`<p class="q">${it.q}</p><div class="opts${one?' one':''}">${it.opts.map((o,j)=>`<button class="opt${it.big?' big':''}" data-ch="${j}">${o}</button>`).join('')}</div><div id="fb"></div>`}
+  else if(it.t==='shade')body=`<p class="q">${it.q}</p><div class="vis" id="sh">${bar(it.parts,[])}</div><p class="hint" id="cnt" style="text-align:center">0 of ${it.parts} shaded</p><button class="go" data-check>Check</button><div id="fb"></div>`;
+  else if(it.t==='fill'){let bi=0;
+    body=`<p class="q">${it.q}</p>${it.hint?`<p class="hint">${it.hint}</p>`:''}`+it.rows.map(r=>`<div class="row">${r.map(x=>typeof x==='string'?`<span>${x}</span>`:`<button class="blank${bi===0?' on':''}" data-b="${bi++}" aria-label="answer box"></button>`).join('')}</div>`).join('')+
+    `<div class="pad">${[1,2,3,4,5,6,7,8,9,0].map(n=>`<button data-k="${n}">${n}</button>`).join('')}<button data-k="del" aria-label="Delete">⌫</button><button data-k="clr" aria-label="Clear">C</button></div><button class="go" data-check>Check</button><div id="fb"></div>`;
+    S.blanks=it.rows.flat().filter(x=>typeof x!=='string');S.vals=S.blanks.map(()=>'')}
+  const q=it.t!=='view';
+  app.innerHTML=`<div class="stage ${q?'qmode':'imode'}"><div class="rail"><button class="x" data-home aria-label="Back to lessons">✕</button><div class="vbar"><b style="--p:${(S.k+1)/S.items.length*100}%"></b></div><span class="cnt">${S.k+1}/${S.items.length}</span></div><div class="sbox">${slideHTML(it.n,hidden,q)}</div>${q?`<div class="panel">${body}</div>`:`<div class="rail r"><button class="nextbig" data-next aria-label="Next">➜</button></div>`}</div>`;
+  const nx=S.items[S.k+1];if(nx){const im=new Image();im.src=`s/${QS.includes(nx.n)?'q':''}${nx.n}.jpg`}
+  scrollTo(0,0)}
+
+function bar(n,sh){const w=260,pw=w/n;let s='';
+  for(let i=0;i<n;i++)s+=`<rect class="part" data-p="${i}" x="${i*pw}" y="0" width="${pw}" height="100" fill="${sh.includes(i)?'#ff6fb5':'#fff'}" stroke="#22182a" stroke-width="3"/>`;
+  return `<svg viewBox="-3 -3 ${w+6} 106" width="${w+6}" role="img" aria-label="rectangle in ${n} equal parts">${s}</svg>`}
+
+function reveal(){const it=S.items[S.k];if(QS.includes(it.n)&&S.last[it.n]===S.k){const im=app.querySelector('.slide .bgi');if(im)im.src=`s/${it.n}.jpg`}}
+function feedback(ok,msg){const it=S.items[S.k];const fb=document.getElementById('fb');const pan=app.querySelector('.panel');
+  const ck=app.querySelector('[data-check]');
+  if(ok){if(S.tries===0)S.score++;S.graded++;S.done=true;if(ck)ck.remove();
+    fb.innerHTML=`<div class="fb good">${['Great job!','You got it!','Awesome!','Super!'][Math.floor(Math.random()*4)]} ${S.tries===0?'⭐':''}<br><span>${it.exp}</span></div><button class="go green" data-next>Next</button>`;reveal()}
+  else{S.tries++;pan.classList.remove('shake');void pan.offsetWidth;pan.classList.add('shake');
+    if(S.tries>=2){S.graded++;S.done=true;if(ck)ck.remove();fb.innerHTML=`<div class="fb bad">Here’s how it works:<br><span>${it.exp}</span></div><button class="go green" data-next>Next</button>`;reveal();return true}
+    fb.innerHTML=`<div class="fb bad">${msg||'Not quite. Try again!'}</div>`}}
+
+function finish(){const p=S.graded?S.score/S.graded:1,n=p>=.9?3:p>=.6?2:1;
+  if(n>(save[S.i]||0)){save[S.i]=n;store()}
+  const nxt=S.i+1<L.length?`<button class="go blue" data-open="${S.i+1}">Next lesson</button>`:'';
+  app.innerHTML=`<div class="endwrap"><div class="panel end"><h2>${L[S.i].t}: done!</h2><span class="stars">${starStr(n)}</span><p>You got <b>${S.score}</b> of <b>${S.graded}</b> right on the first try.</p>${nxt}<button class="go green" data-again>Practice again</button><button class="go" data-home>Back to lessons</button></div></div>`;scrollTo(0,0)}
+
+function paint(){app.querySelectorAll('.blank').forEach((el,i)=>{el.textContent=S.vals[i];el.classList.remove('ok','no');el.classList.toggle('on',i===S.act)})}
+
+app.addEventListener('click',e=>{const t=e.target.closest('button,.part');if(!t)return;const d=t.dataset;
+  if('open' in d)return open(+d.open);
+  if('home' in d)return home();
+  if('again' in d)return open(S.i);
+  if('zoom' in d){const sl=t.closest('.slide');if(sl.parentElement.classList.contains('full')){sl.parentElement.replaceWith(sl);}else{const w=document.createElement('div');w.className='full';sl.replaceWith(w);w.appendChild(sl);w.addEventListener('click',ev=>{if(ev.target===w){w.replaceWith(sl)}})}return}
+  if('next' in d){S.k++;return S.k>=S.items.length?finish():step()}
+  const it=S&&S.items[S.k];if(!it||S.done)return;
+  if('wyr' in d){t.classList.add('pick');S.done=true;document.getElementById('fb').innerHTML=`<div class="fb good">Fun choice! Tell a friend why.</div><button class="go green" data-next>Next</button>`}
+  else if('ch' in d){const ok=+d.ch===it.ans;t.classList.add(ok?'ok':'no');const end=feedback(ok);if(end)app.querySelectorAll('[data-ch]')[it.ans].classList.add('ok')}
+  else if('p' in d){const i=+d.p,j=S.sel.indexOf(i);j<0?S.sel.push(i):S.sel.splice(j,1);
+    document.getElementById('sh').innerHTML=bar(it.parts,S.sel);document.getElementById('cnt').textContent=`${S.sel.length} of ${it.parts} shaded`}
+  else if('b' in d){S.act=+d.b;paint()}
+  else if('k' in d){let v=S.vals[S.act];v=d.k==='del'?v.slice(0,-1):d.k==='clr'?'':(v+d.k).slice(0,4);S.vals[S.act]=v;paint()}
+  else if('check' in d){
+    if(it.t==='shade')return feedback(S.sel.length===it.k,`Count again. You need ${it.k} shaded part${it.k>1?'s':''}.`);
+    if(S.vals.some(v=>v===''))return document.getElementById('fb').innerHTML='<div class="fb bad">Fill in every box first.</div>';
+    const res=S.blanks.map((b,i)=>+S.vals[i]===b.ans);
+    app.querySelectorAll('.blank').forEach((el,i)=>{el.classList.remove('on');el.classList.add(res[i]?'ok':'no')});
+    const ok=res.every(Boolean);if(!ok)S.act=res.indexOf(false);
+    feedback(ok,'Some boxes are not right yet. Fix the red ones!');
+    if(S.done)app.querySelectorAll('.blank').forEach((el,i)=>{el.textContent=S.blanks[i].ans;el.className='blank ok'})}
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){const f=document.querySelector('.full');if(f)f.replaceWith(f.firstChild);return}
+  if(!S||S.done||!S.blanks||S.items[S.k].t!=='fill')return;
+  if(/^[0-9]$/.test(e.key)){S.vals[S.act]=(S.vals[S.act]+e.key).slice(0,4);paint()}
+  else if(e.key==='Backspace'){S.vals[S.act]=S.vals[S.act].slice(0,-1);paint()}
+  else if(e.key==='Tab'&&S.blanks.length>1){e.preventDefault();S.act=(S.act+1)%S.blanks.length;paint()}});
+document.getElementById('rotok').addEventListener('click',()=>document.getElementById('rot').classList.add('off'));
+home();
+}
+</script>
+</body>
+</html>
